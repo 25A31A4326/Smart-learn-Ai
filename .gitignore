@@ -1,0 +1,31 @@
+# Environment & secrets — NEVER commit API keys
+.env
+backend/.env
+*.env.local
+.secret_key
+backend/.secret_key
+
+# Local database & uploaded user files
+*.db
+*.db-wal
+*.db-shm
+backend/uploads/
+backend/data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
